@@ -1,5 +1,11 @@
 {
-    "java.project.referencedLibraries": [
-        "lib/**/*.jar"
-    ]
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "SistemaVentas/lib/**/*.jar"
+        ],
+        "exclude": [
+            "SistemaVentas/lib/sqlite-jdbc.jar"
+        ]
+    }
 }

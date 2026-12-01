@@ -7,7 +7,7 @@ import java.sql.SQLException;
 
 public class ConexionBD {
 
-    private static final String URL = "jdbc:sqlite:inventario.db";
+    private static final String URL = "jdbc:sqlite:SistemaVentas/inventario.db";
 
     public static String probarConexion() {
 
